@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website biodata pribadi dan riwayat pendidikan, pengalaman, serta keahlian.">
+  <meta name="author" content="Nama Anda">
+  <title>Biodata Pribadi | Dina Iriani</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <!-- Header berisi identitas singkat dan tombol pengaturan tampilan -->
+  <header class="site-header" id="beranda">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda" aria-label="Kembali ke beranda">BIODATA<span>.</span></a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian hero menampilkan foto, nama, dan ringkasan diri -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PORTOFOLIO & BIODATA PRIBADI</p>
+          <h1>Halo, saya <span class="accent">Dina Iriani</span>.</h1>
+          <p class="hero-lead">IT Support• Networking</p>
+          <p class="muted">Halaman ini memuat biodata, riwayat pendidikan, pengalaman, keahlian, dan informasi kontak saya.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#data-pribadi">Lihat Biodata</a>
+            <a class="button secondary" href="#kontak">Hubungi Saya</a>
+          </div>
+          <p class="live-clock">Hari ini: <strong id="currentDateTime">Memuat tanggal...</strong></p>
+        </div>
+        <div class="profile-frame">
+          <img src="/img/jpg.jpeg" alt="Foto profil Dina" onerror="this.style.display='none'; document.getElementById('photoFallback').hidden=false;">
+          <div id="photoFallback" class="photo-fallback" hidden>Tambahkan foto<br><small>img/foto-profil.jpg</small></div>
+          <span class="photo-caption">Foto Profil</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ringkasan cepat agar pengunjung langsung mengenal pemilik biodata -->
+    <section class="quick-stats container" aria-label="Ringkasan">
+      <article class="stat-card"><strong>Mengoprasikan komputer</strong><span>Bidang pengalaman</span></article>
+      <article class="stat-card"><strong>Mengoprasikan komputer</strong><span>Bidang keahlian</span></article>
+      <article class="stat-card"><strong>MikroTik,Cisco</strong><span>Teknologi yang dipelajari</span></article>
+    </section>
+
+    <div class="container content-layout">
+      <aside class="side-note">
+        <p class="eyebrow">DAFTAR ISI</p>
+        <a href="#data-pribadi">Data pribadi</a>
+        <a href="#alamat">Alamat & kontak</a>
+        <a href="#keluarga">Data keluarga</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#organisasi">Organisasi</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#profil">Profil pribadi</a>
+      </aside>
+
+      <div class="main-content">
+        <!-- Setiap section berikut berisi data biodata. Ganti nilai "Belum diisi" dengan data yang benar. -->
+        <section class="content-section reveal" id="data-pribadi">
+          <div class="section-heading"><div><p class="eyebrow">01 / IDENTITAS</p><h2>Data Pribadi</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Nama lengkap</span><strong>Dina Iriani</strong></div>
+            <div class="data-item"><span>Nama panggilan</span><strong>Dina</strong></div>
+            <div class="data-item"><span>Tempat lahir</span><strong>Timika</strong></div>
+            <div class="data-item"><span>Tanggal lahir</span><strong><input id="birthDate" type="date" aria-label="Tanggal lahir">01,06,2007</strong></div>
+            <div class="data-item"><span>Umur</span><strong id="ageOutput">20</strong></div>
+            <div class="data-item"><span>Jenis kelamin</span><strong>Perempuan</strong></div>
+            <div class="data-item"><span>Agama</span><strong>Islam</strong></div>
+            <div class="data-item"><span>Kewarganegaraan</span><strong>Indonesia</strong></div>
+            <div class="data-item"><span>Suku</span><strong>Buton</strong></div>
+            <div class="data-item"><span>Golongan darah</span><strong>B</strong></div>
+            <div class="data-item"><span>Tinggi dan berat badan</span><strong>150cm, 74kg</strong></div>
+            <div class="data-item"><span>Status pernikahan</span><strong>Belum Kawin</strong></div>
+            <div class="data-item"><span>Foto diri formal</span><strong>Tambahkan file foto pada folder img</strong></div>
+          </div>
+          <p class="helper">Umur akan muncul setelah tanggal lahir diisi. Data pribadi yang belum diketahui sengaja tidak ditebak.</p>
+        </section>
+
+        <section class="content-section reveal" id="alamat">
+          <div class="section-heading"><div><p class="eyebrow">02 / INFORMASI</p><h2>Alamat dan Kontak</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Alamat lengkap</span><strong>Jl.singaraja</strong></div>
+            <div class="data-item"><span>RT/RW</span><strong>RT01,RW03</strong></div>
+            <div class="data-item"><span>Kelurahan/desa</span><strong>Kebunsiri</strong></div>
+            <div class="data-item"><span>Kecamatan</span><strong>Mimika Baru</strong></div>
+            <div class="data-item"><span>Kota/kabupaten</span><strong>Timika</strong></div>
+            <div class="data-item"><span>Provinsi</span><strong>Papua Tengah</strong></div>
+            <div class="data-item"><span>Kode pos</span><strong>0091</strong></div>
+            <div class="data-item"><span>Nomor HP/WhatsApp</span><strong>081216106587</strong></div>
+            <div class="data-item"><span>Email pribadi</span><strong>dinairiani3@gmail.com</strong></div>
+            <div class="data-item"><span>Media sosial</span><strong>Instagram @din4iri4ni</strong></div>
+          </div>
+        </section>
+
+        <section class="content-section reveal" id="keluarga">
+          <div class="section-heading"><div><p class="eyebrow">03 / KELUARGA</p><h2>Data Keluarga</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Nama ayah</span><strong>Udin Gane</strong></div>
+            <div class="data-item"><span>Pekerjaan ayah</span><strong>Buru Lepas</strong></div>
+            <div class="data-item"><span>Nama ibu</span><strong>Hamida</strong></div>
+            <div class="data-item"><span>Pekerjaan ibu</span><strong>Ibu Ruma Tangga</strong></div>
+            <div class="data-item"><span>Jumlah saudara</span><strong>7</strong></div>
+            <div class="data-item"><span>Nama saudara</span><strong>Liana,Baya,Rahman,Rahim,Dina,Rido,Dino</strong></div>
+            <div class="data-item"><span>Nomor kontak wali</span><strong>081216106587</strong></div>
+            <div class="data-item"><span>Alamat orang tua/wali</span><strong>Jl.Singaraja</strong></div>
+          </div>
+        </section>
+
+        <section class="content-section reveal" id="pendidikan">
+          <div class="section-heading"><div><p class="eyebrow">04–08 / RIWAYAT</p><h2>Riwayat Pendidikan</h2></div><span class="count">5 jenjang</span></div>
+          <div class="education-list">
+            <details class="education-card" open><summary>TK / PAUD <span></span></summary><div class="data-grid compact">
+              <div class="data-item"><span>Nama TK/PAUD</span><strong>Tk kartika</strong></div><div class="data-item"><span>Kota/kabupaten</span><strong>Timika/Mimika</strong></div><div class="data-item"><span>Tahun masuk</span><strong>2013</strong></div><div class="data-item"><span>Tahun lulus</span><strong>2014</strong></div>
+            </div></details>
+            <details class="education-card"><summary>SD / MI <span></span></summary><div class="data-grid compact">
+              <div class="data-item"><span>Nama sekolah</span><strong>SD Impres Koperapoka</strong></div><div class="data-item"><span>NPSN (opsional)</span><strong>22006377</strong></div><div class="data-item"><span>Alamat sekolah</span><strong>Jl.Ahmadyani</strong></div><div class="data-item"><span>Tahun masuk</span><strong>2014</strong></div><div class="data-item"><span>Tahun lulus</span><strong>2020</strong></div><div class="data-item"><span>Nama wali kelas 6</span><strong>Leo</strong></div><div class="data-item"><span>Prestasi/ekstrakurikuler</span><strong>pramuka</strong></div><div class="data-item"><span>Nilai rata-rata ijazah</span><strong>92</strong></div>
+            </div></details>
+            <details class="education-card"><summary>SMP / MTs <span></span></summary><div class="data-grid compact">
+              <div class="data-item"><span>Nama sekolah</span><strong>YPMNU Bina Bakti Wanita</strong></div><div class="data-item"><span>Alamat sekolah</span><strong>Jl.nawaripi</strong></div><div class="data-item"><span>Tahun masuk</span><strong>2020</strong></div><div class="data-item"><span>Tahun lulus</span><strong>2023</strong></div><div class="data-item"><span>Ekstrakurikuler/OSIS</span><strong>pramuka</strong></div><div class="data-item"><span>Prestasi akademik/olahraga</span><strong>Tapak suci</strong></div><div class="data-item"><span>Pelajaran favorit</span><strong>Bahasa Inggris</strong></div>
+            </div></details>
+            <details class="education-card"><summary>SMA / SMK / MA <span></span></summary><div class="data-grid compact">
+              <div class="data-item"><span>Nama sekolah</span><strong>YPMNU Teknologi Informasi Dan Komunikasi</strong></div><div class="data-item"><span>Jenjang dan jenis</span><strong>SMK YPMNU</strong></div><div class="data-item"><span>Jurusan/peminatan</span><strong>RPL</strong></div><div class="data-item"><span>Alamat sekolah</span><strong>Jl.nawaripi</strong></div><div class="data-item"><span>Tahun masuk</span><strong>2023</strong></div><div class="data-item"><span>Tahun lulus</span><strong>2026</strong></div><div class="data-item"><span>Tempat PKL/prakerin</span><strong>BAPENDA</strong></div><div class="data-item"><span>Organisasi/jabatan</span><strong>Rois/anggota</strong></div><div class="data-item"><span>Prestasi</span><strong>Tidak ada </strong></div><div class="data-item"><span>Judul tugas akhir/proyek</span><strong>Laporan prakerin</strong></div>
+            </div></details>
+            <details class="education-card"><summary>Perguruan Tinggi <span></span></summary><div class="data-grid compact">
+              <div class="data-item"><span>Nama perguruan tinggi</span><strong>Politeknik Amamapare Timika</strong></div><div class="data-item"><span>Jurusan/fakultas</span><strong>TRI</strong></div><div class="data-item"><span>Program studi</span><strong>Teknologi Rekayasa</strong></div><div class="data-item"><span>Jenjang</span><strong>D4</strong></div><div class="data-item"><span>NIM</span><strong>265830340031</strong></div><div class="data-item"><span>Angkatan</span><strong>2026</strong></div><div class="data-item"><span>Semester saat ini</span><strong>satu</strong></div><div class="data-item"><span>Dosen pembimbing akademik</span><strong>Sawal Aprian</strong></div><div class="data-item"><span>Status</span><strong>Mahasiswa Aktif</strong></div><div class="data-item"><span>IPK sementara</span><strong>Belum ada</strong></div><div class="data-item"><span>Mata kuliah favorit</span><strong>Bahasa Inggris</strong></div><div class="data-item"><span>Rencana topik tugas akhir</span><strong>Belum Tau</strong></div><div class="data-item"><span>Target tahun lulus</span><strong>2019</strong></div>
+            </div></details>
+          </div>
+          <div class="table-wrap">
+            <h3>Ringkasan Timeline Pendidikan</h3>
+            <table>
+              <thead><tr><th>Jenjang</th><th>Institusi</th><th>Tahun</th><th>Keterangan</th></tr></thead>
+              <tbody>
+                <tr><td>TK/PAUD</td><td>TK Kartika</td><td>2013-2014</td><td>Lulus</td></tr>
+                <tr><td>SD/MI</td><td>SD Impres koperapoka 1</td><td>2014-2020</td><td>Lulus</td></tr>
+                <tr><td>SMP/MTs</td><td>SMP YPMNU Binabakti wanita</td><td>2020-2023</td><td>Lulus</td></tr>
+                <tr><td>SMA/SMK</td><td>SMKS YPMNU Teknologi Informasi & komunikasi </td><td>2023-2026</td><td>Lulus</td></tr>
+                <tr><td>Perguruan tinggi</td><td>Politeknik Amamapare</td><td>2026</td><td>Mahasiswa aktif</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="content-section reveal" id="organisasi">
+          <div class="section-heading"><div><p class="eyebrow">09 / KEGIATAN</p><h2>Organisasi dan Kepanitiaan</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Nama organisasi</span><strong>Himapro TRI</strong></div>
+            <div class="data-item"><span>Jabatan</span><strong>Angota</strong></div>
+            <div class="data-item"><span>Periode tahun</span><strong>2026</strong></div>
+          </div>
+        </section>
+
+        <section class="content-section reveal" id="prestasi">
+          <div class="section-heading"><div><p class="eyebrow">10 / PENCAPAIAN</p><h2>Prestasi dan Sertifikat</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Nama lomba/sertifikasi</span>
+					<strong>
+						<span>- Sertifikat Magang</span> 
+						<span>- Sertifikat kunjungan Sekolah</span> 
+					</strong></div>
+            <div class="data-item"><span>Penyelenggara dan tingkat</span><strong>BAPENDA</strong></div>
+            <div class="data-item"><span>Tahun dan peringkat</span><strong></strong></div>
+
+        <section class="content-section reveal" id="keahlian">
+          <div class="section-heading"><div><p class="eyebrow">11 / KOMPETENSI</p><h2>Keahlian dan Bahasa</h2></div><span class="count"></span></div>
+          <div class="skills-grid">
+            <div class="skill"><div><span>MikroTik</span><b>Keahlian jaringan</b></div><div class="skill-track"><i style="width:78%"></i></div></div>
+            <div class="skill"><div><span>komputer</span><b>menggunakan komputer</b></div><div class="skill-track"><i style="width:78%"></i></div></div>
+            
+          <div class="data-grid">
+            <div class="data-item"><span>Bahasa Indonesia</span><strong>Bahasa utama</strong></div>
+            <div class="data-item"><span>Bahasa Inggris</span><strong>Dasar menengah</strong></div>
+            <div class="data-item"><span>Soft skill</span><strong>Komunikasi, Bekerja Sama Dalam Tim, cepat belajar</strong></div>
+            <div class="data-item"><span>Perangkat lunak</span><strong>Windows, Linux, mendeley, PPT</strong></div>
+          </div>
+          <p class="helper">Persentase keahlian merupakan visual sementara, bukan hasil tes. Ubah agar sesuai kemampuan yang sebenarnya.</p>
+        </section>
+
+        <section class="content-section reveal" id="pengalaman">
+          <div class="section-heading"><div><p class="eyebrow">6 / KARIER</p><h2>Pengalaman kerja</h2></div><span class="count"></span></div>
+          <div class="experience-list">
+
+            <article class="experience-card"><span class="experience-date">2025</span><h3>Magang</h3><p class="company">Kantor BAPENDA</p><p>Bidang Pembukuan</p></article>
+            <article class="experience-card"><span class="experience-date">2026</span><h3>kunjungan Industri</h3><p class="company">Telkomsel</p><p>pengetahuan tentang jaringan OPTIK</p></article>
+            
+        </section>
+
+        <section class="content-section reveal" id="profil">
+          <div class="section-heading"><div><p class="eyebrow">13 / TENTANG SAYA</p><h2>Profil Pribadi</h2></div><span class="count"></span></div>
+          <div class="data-grid">
+            <div class="data-item"><span>Hobi</span><strong>Teknologi, komputer, dan jaringan</strong></div>
+            <div class="data-item"><span>Motto hidup</span><strong>Yang sudah tertakar tidak akan tertukan,tuhan tidak akan menciptakan sedih tanpa merencanakan bahagia setelahnya</strong></div>
+            <div class="data-item"><span>Cita-cita dan rencana karier</span><strong>Menjadi orang sukses dan have dan berguna bagi orang sekitar saya </strong></div>
+            <div class="data-item"><span>Kelebihan dan hal yang ingin diperbaiki</span><strong>Cepat belajar dan komunikatif; terus meningkatkan kemampuan teknis dan bahasa Inggris</strong></div>
+            <div class="data-item full"><span>Deskripsi singkat diri</span><strong>Saya memiliki pengalaman di bidang IT ketertarikan pada teknologi jaringan komputer. Saya senang mempelajari hal baru, menganalisis kendala secara bertahap, dan mencari solusi dari sebuah permasalahan.</strong></div>
+          </div>
+        </section>
+
+        <!-- Form kontak memakai validasi JavaScript sisi browser -->
+        <section class="content-section reveal" id="kontak">
+          <div class="section-heading"><div><p class="eyebrow">FORMULIR</p><h2>Hubungi Saya</h2></div></div>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <label>Nama lengkap<input type="text" id="visitorName" required minlength="2" placeholder="Masukkan nama Anda"></label>
+              <label>Email<input type="email" id="visitorEmail" required placeholder="nama@gmail.com"></label>
+              <label class="full">Subjek<input type="text" id="visitorSubject" required placeholder="Subjek pesan"></label>
+              <label class="full">Pesan<textarea id="visitorMessage" rows="5" required minlength="10" placeholder="Tuliskan pesan Anda..."></textarea></label>
+            </div>
+            <button class="button primary" type="submit">Periksa Pesan</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite">Formulir ini melakukan validasi di browser dan belum mengirim pesan ke server.</p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><p>© <span id="yearNow"></span> Biodata Pribadi. Dibuat dengan HTML, CSS, dan JavaScript.</p><a href="#beranda">Kembali ke atas ↑</a></div>
+  </footer>
+  <button id="backToTop" class="back-top" type="button" aria-label="Kembali ke atas">↑</button>
+</body>
+</html>
+<script src="script.js" defer></script>
